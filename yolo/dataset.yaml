@@ -1,0 +1,45 @@
+# YOLO dataset configuration for welding defect detection
+# Edit paths and class names to match your dataset structure
+
+path: ../data  # root directory containing images and labels
+train: images/train  # train images (relative to 'path')
+val: images/val      # validation images (relative to 'path')
+
+# Optional test set
+# test: images/test
+
+# Class names for welding defects
+names:
+  0: crack
+  1: porosity
+  2: incomplete_fusion
+  3: undercut
+  4: slag_inclusion
+  5: spatter
+  6: overlap
+  7: burn_through
+
+# Dataset structure should be:
+# data/
+#   images/
+#     train/
+#       image1.jpg
+#       image2.jpg
+#       ...
+#     val/
+#       image3.jpg
+#       image4.jpg
+#       ...
+#   labels/
+#     train/
+#       image1.txt
+#       image2.txt
+#       ...
+#     val/
+#       image3.txt
+#       image4.txt
+#       ...
+#
+# Each .txt file contains YOLO format annotations:
+# class_id center_x center_y width height
+# (normalized coordinates 0-1)

@@ -1,0 +1,19 @@
+# Core DL and CV
+torch>=2.2
+torchvision>=0.17
+ultralytics>=8.2
+opencv-python>=4.9
+Pillow>=10.3
+numpy>=1.26
+scikit-learn>=1.5
+pandas>=2.2
+matplotlib>=3.9
+
+# Web API
+fastapi>=0.112
+uvicorn[standard]>=0.30
+pydantic>=2.8
+
+# Utilities
+tqdm>=4.66
+PyYAML>=6.0
