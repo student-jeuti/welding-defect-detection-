@@ -88,7 +88,7 @@ uploaded = st.file_uploader("Upload an image", type=["jpg", "jpeg", "png", "bmp"
 
 if uploaded is not None:
 	img = Image.open(io.BytesIO(uploaded.read())).convert("RGB")
-	st.image(img, caption="Input Image", use_container_width=True)
+	st.image(img, caption="Input Image", width='stretch')
 
 	col1, col2 = st.columns(2)
 
@@ -112,7 +112,7 @@ if uploaded is not None:
 			if results and len(results) > 0:
 				res = results[0]
 				st.write(f"Detections: {len(res.boxes) if res.boxes is not None else 0}")
-				st.image(res.plot(), caption="Detections", use_container_width=True)
+				st.image(res.plot(), caption="Detections", width='stretch')
 			else:
 				st.write("No detections")
 
